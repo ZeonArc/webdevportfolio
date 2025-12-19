@@ -1,0 +1,71 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) var(--spacing-lg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    background: rgba(10, 10, 10, 0.5);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    background: var(--accent-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 2rem;
+    padding: 0.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* The floating pill */
+.nav-pill {
+    position: absolute;
+    top: 0.25rem;
+    left: 0.25rem;
+    height: calc(100% - 0.5rem);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 1.5rem;
+    width: 0;
+    /* Animated by GSAP */
+    pointer-events: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    position: relative;
+    z-index: 1;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    display: block;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+    text-align: center;
+}
+
+.nav-links li.active a,
+.nav-links a:hover {
+    color: var(--text-primary);
+}
